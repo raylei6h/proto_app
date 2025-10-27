@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "339884158193",
+    "project_id": "furfectmeal-project",
+    "storage_bucket": "furfectmeal-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339884158193:android:c1f7b16a382492d6c6cd50",
+        "android_client_info": {
+          "package_name": "com.example.proto_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBM8aCga7IpirK_HG06PW-NkBdXCPI2QTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
